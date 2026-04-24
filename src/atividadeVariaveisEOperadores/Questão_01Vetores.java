@@ -1,4 +1,4 @@
-package atividadeVetores;
+package atividadeVariaveisEOperadores;
 
 import java.util.Scanner;
 
@@ -31,5 +31,5 @@ public class Questão_01Vetores {
 			System.out.println("O número " + numero + " não foi encontrado!");
 		}
 
-	 }
- }
+	}
+}
